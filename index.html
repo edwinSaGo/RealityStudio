@@ -86,6 +86,7 @@
 }
 </script>
 <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<script src="/pixeles.js" defer></script>
 </head>
 <body class="is-locked">
 
@@ -432,7 +433,7 @@
         <h4>Contacto</h4>
         <ul>
           <li><a href="mailto:contacto@realityst.com">contacto@realityst.com</a></li>
-          <li><a href="https://wa.me/573173020116?text=Hola%20Reality%20Studio%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener">WhatsApp Business</a></li>
+          <li><a href="https://wa.me/573173020116?text=Hola%20Reality%20Studio%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp Business</a></li>
           <li>Bogotá, Colombia</li>
         </ul>
       </div>
@@ -579,7 +580,8 @@
     id="arcadeCtaButton"
     target="_blank"
     rel="noopener"
-    aria-label="Escríbenos ya por WhatsApp Business">
+    aria-label="Escríbenos ya por WhatsApp Business"
+    data-track="whatsapp">
     <svg class="arcade-cta__sprite" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
       <rect x="3" y="0" width="1" height="1" fill="var(--amarillo)"/>
       <rect x="8" y="0" width="1" height="1" fill="var(--peach)"/>
